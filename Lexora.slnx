@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Lexora.API/Lexora.API.csproj" />
+  <Project Path="Lexora.Application/Lexora.Application.csproj" />
+  <Project Path="Lexora.Domain/Lexora.Domain.csproj" />
+  <Project Path="Lexora.Infrastructure/Lexora.Infrastructure.csproj" />
+</Solution>
